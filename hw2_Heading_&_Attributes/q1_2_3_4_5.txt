@@ -1,0 +1,18 @@
+1- <!DOCTYPE html>
+2- Quirk Mode
+3- NO
+4- NO
+5- Header1 ... Header6
+--------------------
+2- NO
+3- NO
+4- YES
+-------------------
+title => global
+href => non global 
+src => non global
+hidden => global 
+charset => non global
+class => global 
+id => global
+type => non global
