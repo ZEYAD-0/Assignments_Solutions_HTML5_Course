@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Homework 6</title>
+  <meta name="description" content="homework solve">
+</head>
+<body>
+  <form action="test.cs" method="post">
+    <input type="hidden" name = "To BackEnd" value="007">
+    <div>
+      <label for="Username">Username</label>
+      <br>
+      <input type="text" name="Username" placeholder="Full Name" required>
+    </div>
+    <hr>
+
+    <div>
+      <label for="">Password</label>
+      <br>
+      <input type="password" name="Password" placeholder="Strong Password" minlength="2">
+    </div>
+    <hr>
+
+    <div>
+    <label for="">Mobile</label>
+    <br>
+    <input type="tel" name="Mobile" pattern="[0-9]{11}" placeholder="Only Egypt tel 11 Numbers">
+    </div>
+    <hr>
+
+    <div>
+    <label for="">Email</label>
+    <br>
+    <input type="email" name="Email" value="zeyad@mail" placeholder="Only @mail" required>
+    </div>
+    <hr>
+
+    <div>
+    <label for="">Subject</label>
+    <br>
+    <input type="text" name="Subject" placeholder="Optional">
+    </div>
+    <hr>
+
+    <input type="submit" value="Send Data">
+    <input type="reset" value="Empty Form">
+  </form>
+</body>
+</html>

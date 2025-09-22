@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Homework 7</title>
+  <meta name="description" content="homework solve">
+</head>
+<body>
+  <form action="q1.html" method="get">
+    <input type="hidden" name="Token" value="b92f1fc2fce391ad7af633723afd3055">
+    
+    <div class="email">
+    <label for="email">Email</label>
+    <input
+      type="email"
+      name="email"
+      id="email"
+      value="o@o.com"
+      readonly
+      >
+    </div>
+    <br>
+    
+    <div class="userName" >
+      <label for="user">User Name</label>
+      <input 
+        type="text"
+        name="Username"
+        id="user" 
+        minlength="5"
+        maxlength="20"
+        required 
+        autofocus 
+        >
+    </div>
+    <br>
+
+    <div class="skills">
+      <input type="checkbox" 
+        name="skills" id="ps" value="Problem Solving" checked >
+      <label for="ps">Problem Solving</label>
+
+      <input type="checkbox"
+        name="skills" id="Analysis" value="Logical Thinking" >
+      <label for="Analysis">Analysis Planning</label>
+    </div>
+    <br>
+    <div class="jop">
+      <input type="radio"
+        name="jop" id="front" value="Front-End Developer" >
+      <label for="front">Front End</label>
+
+      <input type="radio"
+        name="jop" id="Back" value="Back-End Developer" checked >
+      <label for="Back">Back End</label>
+      
+    </div>
+
+    <label for="st">Choose</label>
+    <select name="Tech Stack" id="st">
+      <optgroup label="PHP">
+        <option value="PHP5">v5</option>
+        <option value="PHP6">v6</option>
+        <option value="PHP7">v7</option>
+      </optgroup>
+
+      <optgroup label="Python">
+        <option value="2">v2</option>
+        <option value="3">v3</option>
+        <option value="4">v4</option>
+      </optgroup>
+    </select>
+    <hr>
+    <textarea 
+      name="brief" id="brief"
+      placeholder="Write Here Why You Want To Learn Programming"></textarea>
+    <br>
+    
+    <div class="sumbit">
+      <input type="submit" id="sb">
+    </div>
+    <br>
+    
+    <div class="reset">
+    <input type="reset" id="rs">
+    </div>
+
+  </form>
+</body>
+</html>
